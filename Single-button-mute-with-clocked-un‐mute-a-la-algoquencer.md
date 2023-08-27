@@ -1,9 +1,13 @@
 # Introduction
-*Requires blue-3*
-
 Low on buttons and want the `[algoquencer]`'s timesynced unmute behavior?
 
 This snippet does the same, but with a single button, and works with `selects` as well.
+
+## Firmware requirements
+This patch requires at least `blue-3` to run on your DROID setup.
+
+To use with droid versions older than blue-3, you have to use a mixer to manage
+your LED.
 
 # Requirements
 It requires a longer clock, such as the one from the algoquencer `startofbar`
@@ -65,8 +69,5 @@ muted to allow you to multiply an output signal with this to mute it.
     output = L1.1
 
 ```
-
-To use with droid versions older than blue-3, you have to use a mixer to manage
-your LED.
 
 Category: General
