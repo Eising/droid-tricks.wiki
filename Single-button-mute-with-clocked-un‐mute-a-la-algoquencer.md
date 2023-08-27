@@ -66,3 +66,5 @@ muted to allow you to multiply an output signal with this to mute it.
 
 To use with droid versions older than blue-3, you have to use a mixer to manage
 your LED.
+
+Category: General
