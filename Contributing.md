@@ -32,19 +32,3 @@ My awesome droid trick is described here.
 
 Category: General
 ````
-
-## Controlling what goes in to the summary
-If you only want a small section of the page to go in to the text in the README file, simply use headlines. The update script will automatically include everything from the first headline and until something of the same heading level appears again.
-
-For example:
-
-```
-# Introduction
-This part will go into the summary.
-
-## Sub-introduction
-This part will also go into the summary.
-
-# New Section
-This part will not go into the summary.
-```
