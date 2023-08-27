@@ -1,0 +1,1 @@
+Please respect other people's snippets, and only edit them if they contain actual verifiable errors.
