@@ -1,9 +1,5 @@
 Welcome to the droid-tricks wiki!
 
-Use this wiki to add your own tricks, and they will automatically be linked to the README file on the repository front page.
+This wiki is open to everyone to edit, as long as you have a github username.
 
-To add your snippet to a specific category, simply write it in the very bottom of the page, in the format `Category: categoryname`.
-
-See the Categories page for a list of categories, and feel free to add more categories if needed.
-
-Uncategorized snippets will go the General category
+For more information about how to contribute a DROID trick, see the [Contributing](Contributing) page.
