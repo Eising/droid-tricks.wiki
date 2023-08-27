@@ -16,7 +16,7 @@ Tricks can be organized with a category.
 
 To add your snippet to a category, insert a line at the very bottom of your page that says `Category: name-of-category`
 
-All categories are listed in the [Categories](categories) page, and you are allowed to add a new category in that file too, if no categories exist.
+All categories are listed in the [Categories](categories) page, and you are allowed to add a new category in that file too, if needed, but please consider if an existing category exists that may cover it already.
 
 ## Example page
 
