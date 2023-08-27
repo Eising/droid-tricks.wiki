@@ -1,6 +1,6 @@
 *Requires blue-3*
 
-Low on buttons and want the `[algoquencer]`&rsquo; timesynced unmute behavior?
+Low on buttons and want the `[algoquencer]`'s timesynced unmute behavior?
 
 This snippet does the same, but with a single button, and works with `selects` as well.
 
