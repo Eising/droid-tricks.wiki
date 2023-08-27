@@ -1,9 +1,11 @@
+# Introduction
 *Requires blue-3*
 
 Low on buttons and want the `[algoquencer]`'s timesynced unmute behavior?
 
 This snippet does the same, but with a single button, and works with `selects` as well.
 
+# Requirements
 It requires a longer clock, such as the one from the algoquencer `startofbar`
 output for the unmute, and a regular clock for the mute.
 
