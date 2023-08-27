@@ -12,7 +12,7 @@ output for the unmute, and a regular clock for the mute.
 The mute state is translated into a inverted state: `_MUTE` is **1** when not
 muted to allow you to multiply an output signal with this to mute it.
 
-    
+# Snippet    
 ```
 
 # This is a tempo-synced LFO, and will be used to make your unmute LED blink.
