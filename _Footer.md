@@ -1,1 +1,1 @@
-Please respect other people's snippets, and only edit them if they contain actual verifiable errors.
+Please respect the content in this wiki made by other people than yourself. You should only edit them if they contain actual verifiable errors.
