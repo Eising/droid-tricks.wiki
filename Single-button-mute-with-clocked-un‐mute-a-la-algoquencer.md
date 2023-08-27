@@ -1,7 +1,3 @@
----
-Category: General
----
-
 *Requires blue-3*
 
 Low on buttons and want the `[algoquencer]`&rsquo; timesynced unmute behavior?
